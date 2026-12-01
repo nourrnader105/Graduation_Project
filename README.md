@@ -33,8 +33,8 @@ The model was trained using YOLOv8l and achieved the following performance metri
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/KarimElroby7/signify.git
-    cd signify
+    git clone https://github.com/nourrnader105/Graduation_Project.git
+    cd Graduation_Project
     ```
 
 2.  Install the required dependencies:
